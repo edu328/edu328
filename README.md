@@ -2,7 +2,7 @@
 
 **Analista de Sistemas | ADS**
 
-Imagina algo legal aqui.
+🚀 Analista de Sistemas movido a código e paixão por tecnologia. Quando não estou programando, meu habitat natural envolve revisitar **jogos retrô** 🕹️, admirar a engenharia de **aviões de guerra** ✈️, curtir um bom **rock 'n' roll** 🎸 ou criar **arte digital** 🎨.
 
 ---
 
@@ -38,39 +38,11 @@ Imagina algo legal aqui.
 
 <p align="left">
     <img 
-        alt="Python"
-        title="Python" 
+        alt="C++"
+        title="C++" 
         width="40px" 
         style="padding-right: 10px;" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-    />
-    <img 
-        alt="HTML5"
-        title="HTML5" 
-        width="40px" 
-        style="padding-right: 10px;" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-    />
-    <img 
-        alt="CSS3"
-        title="CSS3" 
-        width="40px" 
-        style="padding-right: 10px;" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-    />
-    <img 
-        alt="JavaScript"
-        title="JavaScript" 
-        width="40px" 
-        style="padding-right: 10px;" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-    />
-    <img 
-        alt="PHP"
-        title="PHP" 
-        width="40px" 
-        style="padding-right: 10px;" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
     />
     <img 
         alt="Java"
@@ -80,18 +52,25 @@ Imagina algo legal aqui.
         src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
     />
     <img 
-        alt="C++"
-        title="C++" 
+        alt="MySQL"
+        title="MySQL" 
         width="40px" 
         style="padding-right: 10px;" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
     />
     <img 
-        alt="Oracle"
-        title="Oracle" 
+        alt="C#"
+        title="C#" 
         width="40px" 
         style="padding-right: 10px;" 
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
+    />
+    <img 
+        alt="Flutter"
+        title="Flutter" 
+        width="40px" 
+        style="padding-right: 10px;" 
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" 
     />
 </p>
 
